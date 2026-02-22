@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <ScrollView
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#F5F7FA">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/imageTop"
+                android:layout_width="0dp"
+                android:layout_height="240dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/temple4"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/btnBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_margin="16dp"
+                app:cardCornerRadius="20dp"
+
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="10dp"
+                    android:src="@drawable/backarrow"
+                    />
+            </com.google.android.material.card.MaterialCardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="8dp"
+                app:layout_constraintTop_toBottomOf="@id/imageTop"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:id="@+id/txtTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="ประวัติวัดท้องคุ้ง"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/label1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:textSize="16sp"
+                        android:lineSpacingExtra="6dp"
+                        android:text="่วัดท้องคุ้ง (จังหวัดนนทบุรี) ตั้งอยู่ริมคลองในตำบลบางแม่นาง อำเภอบางใหญ่ เป็นวัดราษฎร์สังกัดคณะสงฆ์มหานิกายที่สร้างขึ้นเมื่อประมาณปี พ.ศ. 2361 (ตรงกับสมัยรัชกาลที่ 2) โดยชื่อวัดมีที่มาจากการตั้งอยู่บริเวณคุ้งน้ำพอดิบพอดี วัดแห่งนี้ถือเป็นศูนย์กลางจิตใจและจุดรวมตัวทำกิจกรรมทางศาสนาของชาวบางใหญ่มาอย่างยาวนานกว่า 200 ปี มีความโดดเด่นด้านการรักษาขนบธรรมเนียมประเพณีท้องถิ่น และเป็นที่ตั้งของโรงเรียนวัดท้องคุ้งที่สร้างโอกาสทางการศึกษาให้แก่เยาวชนในพื้นที่จนถึงปัจจุบัน"/>
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp"/>
+                    <TextView
+                        android:id="@+id/txtactivity"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="กิจกรรมภายในวัด"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <ImageView
+                        android:id="@+id/imageBottom"
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:layout_marginTop="16dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/festival9"
+                        />
+
+                    <TextView
+                        android:id="@+id/label2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:textSize="16sp"
+                        android:lineSpacingExtra="6dp"
+                        android:text="พิธีทำบุญ ถือศีล ๘ ถวายพระราชกุศลเฉลิมพระเกียรติ พระบาทสมเด็จพระเจ้าอยู่หัว เนื่องในโอกาสมหามงคล เฉลิมพระชนมพรรษา ๖ รอบ ๗๒ พรรษา ๒๘"/>
+
+                    <ImageView
+                        android:id="@+id/image1"
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:layout_marginTop="16dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/festival10"
+                        />
+
+                    <TextView
+                        android:id="@+id/label3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:textSize="16sp"
+                        android:lineSpacingExtra="6dp"
+                        android:text="สิ่งที่โดดเด่นของวัดท้องคุ้ง คือ พระอุโบสถ และ โบสถ์มหาอุด ที่สร้างด้วยสถาปัตยกรรมแบบไทยประยุกต์ในสมัยอยุธยา ประดับประดาด้วยลวดลายปูนปั้นอันละเอียดอ่อนและงดงามตามแบบฉบับของศิลปะมอญ ประตู หน้าต่าง และเสาต่าง ๆ ตกแต่งด้วยลายไม้แกะสลักที่ประณีตบรรจง บ่งบอกถึงฝีมือช่างที่ยอดเยี่ยมในสมัยนั้น ภายในพระอุโบสถ ประดิษฐานพระพุทธรูปศักดิ์สิทธิ์และพระพุทธรูปโบราณหลายองค์ ให้พุทธศาสนิกชนได้เข้ามากราบไหว้และขอพร"/>
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp"/>
+
+                    <Button
+                        android:id="@+id/btnmap"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="ไปยัง Google Maps"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>

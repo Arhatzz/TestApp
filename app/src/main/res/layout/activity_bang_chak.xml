@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Temple1">
+
+    <ScrollView
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#F5F7FA">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/imageTop"
+                android:layout_width="0dp"
+                android:layout_height="240dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/temple2"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/btnBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_margin="16dp"
+                app:cardCornerRadius="20dp"
+
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="10dp"
+                    android:src="@drawable/backarrow"
+                    />
+            </com.google.android.material.card.MaterialCardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="8dp"
+                app:layout_constraintTop_toBottomOf="@id/imageTop"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:id="@+id/txtTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="ประวัติวัดบางจาก"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/label1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:textSize="16sp"
+                        android:lineSpacingExtra="6dp"
+                        android:text="่วัดบางจาก ตั้งอยู่ที่ตำบลคลองพระอุดม อำเภอปากเกร็ด จังหวัดนนทบุรี บริเวณริมฝั่งแม่น้ำเจ้าพระยาตรงข้ามเกาะเกร็ด เป็นวัดเก่าแก่ที่สร้างขึ้นเมื่อประมาณปี พ.ศ. 2365 โดยชาวมอญที่อพยพมาตั้งถิ่นฐานในพื้นที่นี้ เดิมวัดตั้งอยู่ริมน้ำและมักถูกน้ำท่วมขังจนชำรุดทรุดโทรม ต่อมาจึงได้มีการบูรณะและย้ายอุโบสถขึ้นมายังพื้นที่ปัจจุบัน จุดเด่นสำคัญที่ดึงดูดพุทธศาสนิกชนคือ 'หลวงพ่อโต' พระพุทธมงคลชัย พระพุทธรูปปางมารวิชัยองค์ใหญ่สีทองอร่ามริมแม่น้ำ และการลอดโบสถ์เพื่อความเป็นสิริมงคลตามความเชื่อเรื่องการสะเดาะเคราะห์ หลังจากที่มีการขุดพบอุโมงค์ใต้โบสถ์และสิ่งศักดิ์สิทธิ์โบราณในระหว่างการบูรณะ ทำให้วัดแห่งนี้กลายเป็นแหล่งท่องเที่ยวเชิงวัฒนธรรมและศูนย์รวมศรัทธาที่สำคัญแห่งหนึ่งของจังหวัดนนทบุรี"/>
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp"/>
+                    <TextView
+                        android:id="@+id/txtactivity"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="กิจกรรมภายในวัด"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <ImageView
+                        android:id="@+id/imageBottom"
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:layout_marginTop="16dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/festival5"
+                        />
+
+                    <TextView
+                        android:id="@+id/label2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:textSize="16sp"
+                        android:lineSpacingExtra="6dp"
+                        android:text="งานประจำปีปิดทองพระยกช่อฟ้าวัดบางจากปากเกร็ดนนทบุรีเริ่ม 23 มกราคมนี้ถึง 1 กุมภาพันธ์ 10 วัน 10 คืนมีคอนเสิร์ตทุกคืนสนุกสนานกับเวทีช้อนไข่ปลาพาโชคการกุศลเครื่องเล่นเด็กๆไฟฟ้าร้านค้าร้านขายสินค้าราคาถูกชมแสงสีเสียงภายในวัด"/>
+
+                    <ImageView
+                        android:id="@+id/image1"
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:layout_marginTop="16dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/festival6"
+                        />
+
+                    <TextView
+                        android:id="@+id/label3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:textSize="16sp"
+                        android:lineSpacingExtra="6dp"
+                        android:text="สวดมนต์ข้ามปี วัดบางจาก ปากเกร็ด นนทบุรี"/>
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp"/>
+
+                    <Button
+                        android:id="@+id/btnmap"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="ไปยัง Google Maps"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

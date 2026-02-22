@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+    <ScrollView
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#F5F7FA">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/imageTop"
+                android:layout_width="0dp"
+                android:layout_height="240dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/temple3"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/btnBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_margin="16dp"
+                app:cardCornerRadius="20dp"
+
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="10dp"
+                    android:src="@drawable/backarrow"
+                    />
+            </com.google.android.material.card.MaterialCardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="8dp"
+                app:layout_constraintTop_toBottomOf="@id/imageTop"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:id="@+id/txtTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="ประวัติวัดปากคลองพระอุดม"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/label1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:textSize="16sp"
+                        android:lineSpacingExtra="6dp"
+                        android:text="่ตั้งอยู่ริมคลองพระอุดม (เดิมชื่อคลองบ้านแหลม) ในตำบลคลองพระอุดม อำเภอปากเกร็ด จังหวัดนนทบุรี เป็นวัดราษฎร์เก่าแก่ของชุมชนชาวมอญที่สร้างขึ้นเมื่อประมาณปี พ.ศ. 2418 (ตรงกับสมัยรัชกาลที่ 5) โดยมีอาคารเสนาสนะสำคัญคือพระอุโบสถครึ่งตึกครึ่งไม้ที่สร้างขึ้นในปีเดียวกับการก่อตั้ง ภายในประดิษฐานพระประธานปางสมาธิอันศักดิ์สิทธิ์ ปัจจุบันวัดแห่งนี้เป็นที่นิยมของสายบุญและสายมูเนื่องจากเป็นที่ประดิษฐาน ท้าวเวสสุวรรณ 3 องค์ (ท้าวเวสสุวรรณโณ คนธรรพ์ยักษ์โข และพระโมคคัลลา) รวมถึงรูปปั้นหมอชีวกโกมารภัจจ์ที่ชาวบ้านมักเดินทางมากราบไหว้ขอพรด้านสุขภาพและโชคลาภอย่างต่อเนื่อง"/>
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp"/>
+                    <TextView
+                        android:id="@+id/txtactivity"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="กิจกรรมภายในวัด"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/label2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:textSize="16sp"
+                        android:lineSpacingExtra="6dp"
+                        android:text="ภายในวัดประดิษฐานท้าวเวสสุวรรณ องค์เจ้าแม่กวนอิม พ่อปู่ศรีสุทโธ แม่ย่าศรีปทุมมา องค์พญานาค พระรอด ปู่ชีวกโกมารภัจจ์ ฯลฯ ให้ได้ชาวพุทธได้สักการะกัน"/>
+
+                    <ImageView
+                        android:id="@+id/imageBottom"
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:layout_marginTop="16dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/festival11"
+                        />
+
+                    <ImageView
+                        android:id="@+id/image1"
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:layout_marginTop="16dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/festival12"
+                        />
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp"/>
+
+                    <Button
+                        android:id="@+id/btnmap"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="ไปยัง Google Maps"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>

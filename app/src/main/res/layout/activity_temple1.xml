@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Temple1">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#F5F7FA">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/imageTop"
+                android:layout_width="0dp"
+                android:layout_height="240dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/temple"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/btnBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_margin="16dp"
+                app:cardCornerRadius="20dp"
+
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="10dp"
+                    android:src="@drawable/backarrow"
+                    />
+            </com.google.android.material.card.MaterialCardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardContent"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="8dp"
+                app:layout_constraintTop_toBottomOf="@id/imageTop"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="-30dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:id="@+id/txtTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="ประวัติวัดสะพานสูง"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/label1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:textSize="16sp"
+                        android:lineSpacingExtra="6dp"
+                        android:text="่วัดสะพานสูง (เดิมชื่อวัดหนองบัว) ตั้งอยู่ในอำเภอปากเกร็ด จังหวัดนนทบุรี สร้างขึ้นเมื่อประมาณปี พ.ศ. 2395 ในสมัยรัชกาลที่ 3 โดยมี หลวงปู่เอี่ยม ปฐมนาม เป็นเจ้าอาวาสรูปแรกผู้สร้างความเจริญและชื่อเสียงให้แก่วัดผ่านวิชาอาคมอันแก่กล้า โดยเฉพาะ ตะกรุดโสฬสมงคล และ พระปิดตา ที่ถือเป็นสุดยอดวัตถุมงคลของไทย ต่อมาสมเด็จพระมหาสมณเจ้า กรมพระยาวชิรญาณวโรรส ได้ประทานชื่อ 'วัดสะพานสูง' ตามลักษณะสะพานไม้สูงที่ชาวบ้านสร้างข้ามคลองในสมัยนั้น ปัจจุบันวัดแห่งนี้ยังคงเป็นศูนย์รวมศรัทธาที่พุทธศาสนิกชนนิยมมากราบไหว้รูปหล่อหลวงปู่เอี่ยมเพื่อขอพรและโชคลาภอย่างไม่ขาดสาย"/>
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp"/>
+                    <TextView
+                        android:id="@+id/txtactivity"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="กิจกรรมภายในวัด"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <ImageView
+                        android:id="@+id/imageBottom"
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:layout_marginTop="16dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/festival"
+                        />
+
+                    <TextView
+                        android:id="@+id/label2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:textSize="16sp"
+                        android:lineSpacingExtra="6dp"
+                        android:text="งานปิดทองประจำปี วัดสพานสูง ทำบุญทักษิณานุปทาน อุทิศถวายแด่บุรพาจารย์ วัดสพานสูง 📌ระหว่างวันที่ 27 ธันวาคม ถึง วันที่ 5 มกราคม 2569
+มีมหรสพ ชมฟรีตลอดงาน🎈🎢🎡🎢🎈"/>
+
+                    <ImageView
+                        android:id="@+id/image1"
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:layout_marginTop="16dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/festival2"
+                        />
+
+                    <TextView
+                        android:id="@+id/label3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:textSize="16sp"
+                        android:lineSpacingExtra="6dp"
+                        android:text="นครปากเกร็ด ร่วมเฝ้าทูลละอองพระบาทรับเสด็จฯ สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ สยามบรมราชกุมารี เสด็จพระราชดำเนิน ทรงยกยอดฉัตรพระมหารามัญเจดีย์ และทรงเปิดป้ายสมโภชพระอาราม ครบ 150 ปี"/>
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp"/>
+
+                    <Button
+                        android:id="@+id/btnmap"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="ไปยัง Google Maps"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
